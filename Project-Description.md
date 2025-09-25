@@ -9,7 +9,7 @@
 
 **🚀 A comprehensive console-based Java application for academic management**
 
-**Author:** Budhwani Gaurav Pratap
+**Author:** BANUKA SHARAN TEJA
 
 [![GitHub stars](https://img.shields.io/github/stars/username/CCRM?style=social)](https://github.com/username/CCRM)
 [![GitHub forks](https://img.shields.io/github/forks/username/CCRM?style=social)](https://github.com/username/CCRM)
@@ -1419,9 +1419,9 @@ ENR005,STU003,PHY101,SPRING,2024-01-15,B
 
 ## 👨‍💻 About the Developer
 
-### 🎓 Budhwani Gaurav Pratap
+### 🎓 BANUKA SHARAN TEJA
 
-**📧 Contact**: [budhwani.24mip10087@vitbhopal.ac.in]  
+**📧 Contact**: [banuka.24mip10065@vitbhopal.ac.in]  
 **🎓 Institution**: [VIT University, Bhopal]  
 **📅 Project Date**: September 2025 
 
@@ -1451,7 +1451,7 @@ ENR005,STU003,PHY101,SPRING,2024-01-15,B
 
 **⭐ If you found this project helpful, please give it a star!**
 
-[![Made with ❤️ by Budhwani Gaurav Pratap](https://img.shields.io/badge/Made%20with%20❤️%20by-Budhwani%20Gaurav%20Pratap-red?style=for-the-badge)](https://github.com/your-username)
+[![Made with ❤️ by BANUKA SHARAN TEJA](https://github.com/your-username)
 
 </div>
 
